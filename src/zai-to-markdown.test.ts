@@ -175,11 +175,9 @@ describe("captured Z.ai history traffic", () => {
       latest[0]!,
     ];
 
-    assert.deepEqual(__testing.prependUnseenTurns(latest, older).map((turn) => turn.key), [
-      "message-u1",
-      "message-a1",
-      "message-u2",
-      "message-a2",
-    ]);
+    assert.deepEqual(
+      __testing.prependUnseenTurns(latest, older).map((turn) => turn.key),
+      ["message-u1", "message-a1", "message-u2", "message-a2"],
+    );
   });
 });

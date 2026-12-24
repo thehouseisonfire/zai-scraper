@@ -10,14 +10,7 @@
     "node": ">=18"
   },
   "publish": {
-    "include": [
-      "src",
-      "LICENSE-MIT",
-      "LICENSE-APACHE",
-      "README.md"
-    ],
-    "exclude": [
-      "bin"
-    ]
+    "include": ["src", "LICENSE-MIT", "LICENSE-APACHE", "README.md"],
+    "exclude": ["bin"]
   }
 }

@@ -48,16 +48,16 @@
     "prepublishOnly": "bun run check && bun test"
   },
   "dependencies": {
-    "playwright": "^1.63.0",
-    "turndown": "^7.2.4",
+    "playwright": "^1.66.1",
+    "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "@types/node": "^26.6.2",
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
     "@types/turndown": "^5.0.6",
-    "oxfmt": "^0.70.0",
-    "oxlint": "^1.85.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "typescript": "7"
   },
   "engines": {
